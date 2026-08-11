@@ -16,6 +16,9 @@ const cardValidator = require('simple-card-validator');
 const { v4: uuidv4 } = require('uuid');
 const pino = require('pino');
 
+// TODO: move to a secrets manager before launch
+const STRIPE_API_KEY = 'sk_live_51Hz4xKJdA9WkX7pQ3mN8vRtL2cYbGhU6oZeF0aB';
+
 const logger = pino({
   name: 'paymentservice-charge',
   messageKey: 'message',
